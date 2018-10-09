@@ -7,3 +7,4 @@
 **举例**
  数字化门票、数字化发票等
 
+[举例参考](https://www.leiphone.com/news/201806/dsk6ywEQ1gPgTJJE.html)
